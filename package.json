@@ -1,0 +1,22 @@
+{
+  "name": "zemlya-oblik",
+  "version": "1.0.0",
+  "description": "ЗемляОблік — інформаційна система обліку купівлі-продажу земельних ділянок (курсова робота з МПІС) — готово до розгортання на Vercel",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "test": "node --no-warnings --test tests/api.test.js",
+    "build": "esbuild client/src/main.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV=\"production\" --outfile=public/app.js",
+    "dev": "esbuild client/src/main.jsx --bundle --jsx=automatic --outfile=public/app.js --watch"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "author": "Огоновський Р., група РІ-31",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
