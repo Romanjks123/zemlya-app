@@ -6,8 +6,8 @@
   "scripts": {
     "start": "node --no-warnings server/index.js",
     "test": "node --no-warnings --test tests/api.test.js",
-    "build": "esbuild client/src/main.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV=\"production\" --outfile=public/app.js",
-    "dev": "esbuild client/src/main.jsx --bundle --jsx=automatic --outfile=public/app.js --watch"
+    "build": "node build.js",
+    "dev": "node build.js --watch"
   },
   "engines": {
     "node": "24.x"
